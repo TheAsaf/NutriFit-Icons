@@ -1,0 +1,659 @@
+[
+  {
+    "id": "hummus",
+    "name_he": "חומוס ממרח",
+    "name_en": "Hummus",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "ממרח חומוס",
+      "חומוס עם טחינה"
+    ],
+    "svg": "hummus.svg",
+    "mono_svg": "mono/hummus.svg"
+  },
+  {
+    "id": "falafel",
+    "name_he": "פלאפל",
+    "name_en": "Falafel",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "כדור פלאפל",
+      "כדורי פלאפל"
+    ],
+    "svg": "falafel.svg",
+    "mono_svg": "mono/falafel.svg"
+  },
+  {
+    "id": "schnitzel",
+    "name_he": "שניצל",
+    "name_en": "Chicken schnitzel",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "שניצל עוף",
+      "שניצל אפוי"
+    ],
+    "svg": "schnitzel.svg",
+    "mono_svg": "mono/schnitzel.svg"
+  },
+  {
+    "id": "challah",
+    "name_he": "חלה",
+    "name_en": "Challah",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "חלה קלועה",
+      "חלת שבת"
+    ],
+    "svg": "challah.svg",
+    "mono_svg": "mono/challah.svg"
+  },
+  {
+    "id": "bourekas",
+    "name_he": "בורקס",
+    "name_en": "Bourekas",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "בורקס גבינה",
+      "בורקס תפוח אדמה"
+    ],
+    "svg": "bourekas.svg",
+    "mono_svg": "mono/bourekas.svg"
+  },
+  {
+    "id": "pita",
+    "name_he": "פיתה",
+    "name_en": "Pita",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "פיתה כוסמין",
+      "מיני פיתה"
+    ],
+    "svg": "pita.svg",
+    "mono_svg": "mono/pita.svg"
+  },
+  {
+    "id": "beet_kubbeh",
+    "name_he": "קובה סלק",
+    "name_en": "Beet kubbeh soup",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "קובה אדומה",
+      "מרק קובה סלק",
+      "קובה סלק במרק"
+    ],
+    "svg": "beet_kubbeh.svg",
+    "mono_svg": "mono/beet_kubbeh.svg"
+  },
+  {
+    "id": "latkes",
+    "name_he": "לביבות תפוח אדמה",
+    "name_en": "Potato latkes",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "לביבות",
+      "לביבה",
+      "לאטקס"
+    ],
+    "svg": "latkes.svg",
+    "mono_svg": "mono/latkes.svg"
+  },
+  {
+    "id": "shawarma",
+    "name_he": "שווארמה",
+    "name_en": "Shawarma",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "שווארמה עוף",
+      "שווארמה הודו"
+    ],
+    "svg": "shawarma.svg",
+    "mono_svg": "mono/shawarma.svg"
+  },
+  {
+    "id": "shakshuka",
+    "name_he": "שקשוקה",
+    "name_en": "Shakshuka",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [],
+    "svg": "shakshuka.svg",
+    "mono_svg": "mono/shakshuka.svg"
+  },
+  {
+    "id": "tahini",
+    "name_he": "טחינה",
+    "name_en": "Tahini",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "טחינה גולמית",
+      "טחינה מוכנה"
+    ],
+    "svg": "tahini.svg",
+    "mono_svg": "mono/tahini.svg"
+  },
+  {
+    "id": "israeli_couscous",
+    "name_he": "פתיתים",
+    "name_en": "Israeli couscous",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "פתיתים מבושלים",
+      "פתיתים אפויים",
+      "קוסקוס ישראלי"
+    ],
+    "svg": "israeli_couscous.svg",
+    "mono_svg": "mono/israeli_couscous.svg"
+  },
+  {
+    "id": "cholent",
+    "name_he": "חמין",
+    "name_en": "Cholent",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "טשולנט",
+      "חמין לשבת"
+    ],
+    "svg": "cholent.svg",
+    "mono_svg": "mono/cholent.svg"
+  },
+  {
+    "id": "israeli_salad",
+    "name_he": "סלט ישראלי",
+    "name_en": "Israeli chopped salad",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "סלט קצוץ",
+      "סלט ירקות קצוץ"
+    ],
+    "svg": "israeli_salad.svg",
+    "mono_svg": "mono/israeli_salad.svg"
+  },
+  {
+    "id": "matbucha",
+    "name_he": "מטבוחה",
+    "name_en": "Matbucha",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "סלט מטבוחה"
+    ],
+    "svg": "matbucha.svg",
+    "mono_svg": "mono/matbucha.svg"
+  },
+  {
+    "id": "cottage_cheese",
+    "name_he": "קוטג׳",
+    "name_en": "Cottage cheese",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "קוטג",
+      "גבינת קוטג׳"
+    ],
+    "svg": "cottage_cheese.svg",
+    "mono_svg": "mono/cottage_cheese.svg"
+  },
+  {
+    "id": "bulgarian_cheese",
+    "name_he": "גבינה בולגרית",
+    "name_en": "Bulgarian white cheese",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "בולגרית",
+      "גבינה בולגרית 5%",
+      "גבינה בולגרית 5 אחוז"
+    ],
+    "svg": "bulgarian_cheese.svg",
+    "mono_svg": "mono/bulgarian_cheese.svg"
+  },
+  {
+    "id": "white_cheese",
+    "name_he": "גבינה לבנה",
+    "name_en": "Israeli white cheese",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "גבינה לבנה למריחה",
+      "גבינה לבנה 5%"
+    ],
+    "svg": "white_cheese.svg",
+    "mono_svg": "mono/white_cheese.svg"
+  },
+  {
+    "id": "protein_shake",
+    "name_he": "משקה חלבון",
+    "name_en": "Protein shake",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "שייק חלבון",
+      "משקה חלבון מוכן"
+    ],
+    "svg": "protein_shake.svg",
+    "mono_svg": "mono/protein_shake.svg"
+  },
+  {
+    "id": "protein_powder",
+    "name_he": "אבקת חלבון",
+    "name_en": "Protein powder",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "אבקת מי גבינה",
+      "חלבון מי גבינה",
+      "אבקת חלבון מי גבינה"
+    ],
+    "svg": "protein_powder.svg",
+    "mono_svg": "mono/protein_powder.svg"
+  },
+  {
+    "id": "canned_tuna",
+    "name_he": "טונה משומרת",
+    "name_en": "Canned tuna",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "טונה במים",
+      "טונה בשמן",
+      "טונה מקופסה"
+    ],
+    "svg": "canned_tuna.svg",
+    "mono_svg": "mono/canned_tuna.svg"
+  },
+  {
+    "id": "grilled_chicken_breast",
+    "name_he": "חזה עוף בגריל",
+    "name_en": "Grilled chicken breast",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "חזה עוף צלוי",
+      "פילה עוף בגריל"
+    ],
+    "svg": "grilled_chicken_breast.svg",
+    "mono_svg": "mono/grilled_chicken_breast.svg"
+  },
+  {
+    "id": "chicken_patties",
+    "name_he": "קציצות עוף",
+    "name_en": "Chicken patties",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "קציצת עוף",
+      "קציצות עוף עם ירקות"
+    ],
+    "svg": "chicken_patties.svg",
+    "mono_svg": "mono/chicken_patties.svg"
+  },
+  {
+    "id": "fish_patties",
+    "name_he": "קציצות דג",
+    "name_en": "Fish patties",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "קציצת דג",
+      "קציצות דגים",
+      "קציצות דג ברוטב"
+    ],
+    "svg": "fish_patties.svg",
+    "mono_svg": "mono/fish_patties.svg"
+  },
+  {
+    "id": "omelette",
+    "name_he": "חביתה",
+    "name_en": "Omelette",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "אומלט",
+      "חביתת ביצים"
+    ],
+    "svg": "omelette.svg",
+    "mono_svg": "mono/omelette.svg"
+  },
+  {
+    "id": "hard_boiled_egg",
+    "name_he": "ביצה קשה",
+    "name_en": "Hard-boiled egg",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "ביצים קשות",
+      "ביצה מבושלת"
+    ],
+    "svg": "hard_boiled_egg.svg",
+    "mono_svg": "mono/hard_boiled_egg.svg"
+  },
+  {
+    "id": "kiwi",
+    "name_he": "קיווי",
+    "name_en": "Kiwi",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "קיווי ירוק"
+    ],
+    "svg": "kiwi.svg",
+    "mono_svg": "mono/kiwi.svg"
+  },
+  {
+    "id": "pomegranate",
+    "name_he": "רימון",
+    "name_en": "Pomegranate",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "גרגרי רימון"
+    ],
+    "svg": "pomegranate.svg",
+    "mono_svg": "mono/pomegranate.svg"
+  },
+  {
+    "id": "sweet_potato",
+    "name_he": "בטטה",
+    "name_en": "Sweet potato",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "בטטה אפויה",
+      "בטטה בתנור"
+    ],
+    "svg": "sweet_potato.svg",
+    "mono_svg": "mono/sweet_potato.svg"
+  },
+  {
+    "id": "pomelo",
+    "name_he": "פומלה",
+    "name_en": "Pomelo",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "פומלו"
+    ],
+    "svg": "pomelo.svg",
+    "mono_svg": "mono/pomelo.svg"
+  },
+  {
+    "id": "mango",
+    "name_he": "מנגו",
+    "name_en": "Mango",
+    "group": "Produce & nuts",
+    "aliases_he": [],
+    "svg": "mango.svg",
+    "mono_svg": "mono/mango.svg"
+  },
+  {
+    "id": "peach",
+    "name_he": "אפרסק",
+    "name_en": "Peach",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "נקטרינה"
+    ],
+    "svg": "peach.svg",
+    "mono_svg": "mono/peach.svg"
+  },
+  {
+    "id": "dates",
+    "name_he": "תמרים",
+    "name_en": "Dates",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "תמר",
+      "תמר מג׳הול",
+      "תמר מגהול"
+    ],
+    "svg": "dates.svg",
+    "mono_svg": "mono/dates.svg"
+  },
+  {
+    "id": "pistachios",
+    "name_he": "פיסטוקים",
+    "name_en": "Pistachios",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "פיסטוק",
+      "פיסטוק עם קליפה"
+    ],
+    "svg": "pistachios.svg",
+    "mono_svg": "mono/pistachios.svg"
+  },
+  {
+    "id": "dragon_fruit",
+    "name_he": "פיטאיה",
+    "name_en": "Dragon fruit",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "פרי הדרקון"
+    ],
+    "svg": "dragon_fruit.svg",
+    "mono_svg": "mono/dragon_fruit.svg"
+  },
+  {
+    "id": "sourdough_bread",
+    "name_he": "לחם מחמצת",
+    "name_en": "Sourdough bread",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "מחמצת",
+      "לחם שאור",
+      "לחם מחמצת עם בצל"
+    ],
+    "svg": "sourdough_bread.svg",
+    "mono_svg": "mono/sourdough_bread.svg"
+  },
+  {
+    "id": "sfenj",
+    "name_he": "ספינג׳",
+    "name_en": "Sfenj",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "ספינג",
+      "ספינג עם סוכר"
+    ],
+    "svg": "sfenj.svg",
+    "mono_svg": "mono/sfenj.svg"
+  },
+  {
+    "id": "honey_cookie",
+    "name_he": "דובשנית",
+    "name_en": "Honey spice cookie",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "דובשניה",
+      "עוגיית דבש",
+      "דובשניות"
+    ],
+    "svg": "honey_cookie.svg",
+    "mono_svg": "mono/honey_cookie.svg"
+  },
+  {
+    "id": "krembo",
+    "name_he": "קרמבו",
+    "name_en": "Krembo",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "קרמבו וניל",
+      "קרמבו מוקה"
+    ],
+    "svg": "krembo.svg",
+    "mono_svg": "mono/krembo.svg"
+  },
+  {
+    "id": "peanut_puffs",
+    "name_he": "חטיף בוטנים תפוח",
+    "name_en": "Peanut puffs",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "במבה",
+      "חטיף בוטנים",
+      "במבה רגילה"
+    ],
+    "svg": "peanut_puffs.svg",
+    "mono_svg": "mono/peanut_puffs.svg"
+  },
+  {
+    "id": "chocolate_wafer",
+    "name_he": "ופל שוקולד",
+    "name_en": "Chocolate wafer",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "וופל שוקולד",
+      "ופל מצופה שוקולד"
+    ],
+    "svg": "chocolate_wafer.svg",
+    "mono_svg": "mono/chocolate_wafer.svg"
+  },
+  {
+    "id": "chicken_nuggets",
+    "name_he": "נאגטס עוף",
+    "name_en": "Chicken nuggets",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "נאגטס",
+      "נאגט עוף"
+    ],
+    "svg": "chicken_nuggets.svg",
+    "mono_svg": "mono/chicken_nuggets.svg"
+  },
+  {
+    "id": "gyoza",
+    "name_he": "גיוזה",
+    "name_en": "Gyoza",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "גיוזה עוף",
+      "גיוזה בשר",
+      "גיוזה צרובה"
+    ],
+    "svg": "gyoza.svg",
+    "mono_svg": "mono/gyoza.svg"
+  },
+  {
+    "id": "gnocchi",
+    "name_he": "ניוקי",
+    "name_en": "Gnocchi",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "ניוקי תפוחי אדמה",
+      "ניוקי ברוטב עגבניות"
+    ],
+    "svg": "gnocchi.svg",
+    "mono_svg": "mono/gnocchi.svg"
+  },
+  {
+    "id": "ravioli",
+    "name_he": "רביולי",
+    "name_en": "Ravioli",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "רביולי גבינה",
+      "רביולי פטריות"
+    ],
+    "svg": "ravioli.svg",
+    "mono_svg": "mono/ravioli.svg"
+  },
+  {
+    "id": "udon_stir_fry",
+    "name_he": "אודון מוקפץ",
+    "name_en": "Udon stir-fry",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "אטריות אודון מוקפצות",
+      "מוקפץ אודון"
+    ],
+    "svg": "udon_stir_fry.svg",
+    "mono_svg": "mono/udon_stir_fry.svg"
+  },
+  {
+    "id": "chicken_stir_fry",
+    "name_he": "מוקפץ עוף",
+    "name_en": "Chicken stir-fry",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "מוקפץ עוף וירקות",
+      "עוף מוקפץ"
+    ],
+    "svg": "chicken_stir_fry.svg",
+    "mono_svg": "mono/chicken_stir_fry.svg"
+  },
+  {
+    "id": "french_onion_soup",
+    "name_he": "מרק בצל",
+    "name_en": "French onion soup",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "מרק בצל צרפתי"
+    ],
+    "svg": "french_onion_soup.svg",
+    "mono_svg": "mono/french_onion_soup.svg"
+  },
+  {
+    "id": "jasmine_rice",
+    "name_he": "אורז יסמין",
+    "name_en": "Jasmine rice",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "אורז לבן יסמין",
+      "אורז יסמין מבושל"
+    ],
+    "svg": "jasmine_rice.svg",
+    "mono_svg": "mono/jasmine_rice.svg"
+  },
+  {
+    "id": "peanut_butter",
+    "name_he": "חמאת בוטנים",
+    "name_en": "Peanut butter",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "חמאת בוטנים טבעית"
+    ],
+    "svg": "peanut_butter.svg",
+    "mono_svg": "mono/peanut_butter.svg"
+  },
+  {
+    "id": "chili_oil",
+    "name_he": "שמן צ׳ילי",
+    "name_en": "Chili oil",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "שמן צילי",
+      "שמן צ׳ילי חריף"
+    ],
+    "svg": "chili_oil.svg",
+    "mono_svg": "mono/chili_oil.svg"
+  },
+  {
+    "id": "garlic_confit",
+    "name_he": "שום קונפי",
+    "name_en": "Garlic confit",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "שיני שום קונפי"
+    ],
+    "svg": "garlic_confit.svg",
+    "mono_svg": "mono/garlic_confit.svg"
+  },
+  {
+    "id": "vegetable_fritters",
+    "name_he": "לביבות ירק",
+    "name_en": "Vegetable fritters",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "לביבות בטטה",
+      "לביבות ירקות",
+      "לביבות ירק אפויות"
+    ],
+    "svg": "vegetable_fritters.svg",
+    "mono_svg": "mono/vegetable_fritters.svg"
+  },
+  {
+    "id": "pretzel_roll",
+    "name_he": "לחמניית פרעצל",
+    "name_en": "Pretzel roll",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "לחמניית בייגלה"
+    ],
+    "svg": "pretzel_roll.svg",
+    "mono_svg": "mono/pretzel_roll.svg"
+  },
+  {
+    "id": "radish",
+    "name_he": "צנונית",
+    "name_en": "Radish",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "צנוניות",
+      "צנונית אדומה"
+    ],
+    "svg": "radish.svg",
+    "mono_svg": "mono/radish.svg"
+  }
+]
