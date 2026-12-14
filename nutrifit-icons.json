@@ -655,5 +655,302 @@
     ],
     "svg": "radish.svg",
     "mono_svg": "mono/radish.svg"
+  },
+  {
+    "id": "whole_wheat_bread",
+    "name_he": "לחם חיטה מלאה",
+    "name_en": "Whole-wheat bread",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "לחם מלא",
+      "לחם מקמח חיטה מלאה"
+    ],
+    "svg": "whole_wheat_bread.svg",
+    "mono_svg": "mono/whole_wheat_bread.svg"
+  },
+  {
+    "id": "rye_bread",
+    "name_he": "לחם שיפון",
+    "name_en": "Rye bread",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "לחם שיפון מלא"
+    ],
+    "svg": "rye_bread.svg",
+    "mono_svg": "mono/rye_bread.svg"
+  },
+  {
+    "id": "spelt_bread",
+    "name_he": "לחם כוסמין",
+    "name_en": "Spelt bread",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "לחם כוסמין מלא"
+    ],
+    "svg": "spelt_bread.svg",
+    "mono_svg": "mono/spelt_bread.svg"
+  },
+  {
+    "id": "jerusalem_bagel",
+    "name_he": "בייגלה ירושלמי",
+    "name_en": "Jerusalem sesame bagel",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "בייגל ירושלמי",
+      "כעך ירושלמי"
+    ],
+    "svg": "jerusalem_bagel.svg",
+    "mono_svg": "mono/jerusalem_bagel.svg"
+  },
+  {
+    "id": "bagel",
+    "name_he": "בייגל עגול",
+    "name_en": "Round bagel",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "בייגל אמריקאי",
+      "בייגל פרג"
+    ],
+    "svg": "bagel.svg",
+    "mono_svg": "mono/bagel.svg"
+  },
+  {
+    "id": "focaccia",
+    "name_he": "פוקאצ׳ה",
+    "name_en": "Focaccia",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "פוקאצה",
+      "פוקצ׳ה"
+    ],
+    "svg": "focaccia.svg",
+    "mono_svg": "mono/focaccia.svg"
+  },
+  {
+    "id": "ciabatta",
+    "name_he": "ג׳בטה",
+    "name_en": "Ciabatta",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "גבטה",
+      "צ׳יאבטה",
+      "ציאבטה"
+    ],
+    "svg": "ciabatta.svg",
+    "mono_svg": "mono/ciabatta.svg"
+  },
+  {
+    "id": "milk_bun",
+    "name_he": "לחמניית חלב",
+    "name_en": "Milk bun",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "לחמניית חלב יפנית"
+    ],
+    "svg": "milk_bun.svg",
+    "mono_svg": "mono/milk_bun.svg"
+  },
+  {
+    "id": "matzo",
+    "name_he": "מצה",
+    "name_en": "Matzo",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "מצות",
+      "מצה רגילה"
+    ],
+    "svg": "matzo.svg",
+    "mono_svg": "mono/matzo.svg"
+  },
+  {
+    "id": "malawach",
+    "name_he": "מלאווח",
+    "name_en": "Malawach",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "מלאוח"
+    ],
+    "svg": "malawach.svg",
+    "mono_svg": "mono/malawach.svg"
+  },
+  {
+    "id": "jachnun",
+    "name_he": "ג׳חנון",
+    "name_en": "Jachnun",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "גחנון",
+      "ג׳חנון תימני"
+    ],
+    "svg": "jachnun.svg",
+    "mono_svg": "mono/jachnun.svg"
+  },
+  {
+    "id": "kubaneh",
+    "name_he": "קובנה",
+    "name_en": "Kubaneh",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "קובנה תימנית"
+    ],
+    "svg": "kubaneh.svg",
+    "mono_svg": "mono/kubaneh.svg"
+  },
+  {
+    "id": "english_muffin",
+    "name_he": "מאפין אנגלי",
+    "name_en": "English muffin",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [],
+    "svg": "english_muffin.svg",
+    "mono_svg": "mono/english_muffin.svg"
+  },
+  {
+    "id": "breadsticks",
+    "name_he": "מקלות לחם",
+    "name_en": "Breadsticks",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "גריסיני"
+    ],
+    "svg": "breadsticks.svg",
+    "mono_svg": "mono/breadsticks.svg"
+  },
+  {
+    "id": "crispbread",
+    "name_he": "לחם פריך",
+    "name_en": "Crispbread",
+    "group": "Bakery, snacks & desserts",
+    "aliases_he": [
+      "קריספברד",
+      "פריכית שיפון"
+    ],
+    "svg": "crispbread.svg",
+    "mono_svg": "mono/crispbread.svg"
+  },
+  {
+    "id": "avocado",
+    "name_he": "אבוקדו",
+    "name_en": "Avocado",
+    "group": "Produce & nuts",
+    "aliases_he": [],
+    "svg": "avocado.svg",
+    "mono_svg": "mono/avocado.svg"
+  },
+  {
+    "id": "eggplant",
+    "name_he": "חציל",
+    "name_en": "Eggplant",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "חציל קלוי"
+    ],
+    "svg": "eggplant.svg",
+    "mono_svg": "mono/eggplant.svg"
+  },
+  {
+    "id": "beetroot",
+    "name_he": "סלק",
+    "name_en": "Beetroot",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "סלק אדום",
+      "סלק מבושל"
+    ],
+    "svg": "beetroot.svg",
+    "mono_svg": "mono/beetroot.svg"
+  },
+  {
+    "id": "pickles",
+    "name_he": "מלפפונים חמוצים",
+    "name_en": "Cucumber pickles",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "מלפפון חמוץ"
+    ],
+    "svg": "pickles.svg",
+    "mono_svg": "mono/pickles.svg"
+  },
+  {
+    "id": "cauliflower",
+    "name_he": "כרובית",
+    "name_en": "Cauliflower",
+    "group": "Produce & nuts",
+    "aliases_he": [],
+    "svg": "cauliflower.svg",
+    "mono_svg": "mono/cauliflower.svg"
+  },
+  {
+    "id": "corn_on_cob",
+    "name_he": "קלח תירס",
+    "name_en": "Corn on the cob",
+    "group": "Produce & nuts",
+    "aliases_he": [
+      "תירס בקלח",
+      "קלח תירס מבושל"
+    ],
+    "svg": "corn_on_cob.svg",
+    "mono_svg": "mono/corn_on_cob.svg"
+  },
+  {
+    "id": "cornflakes",
+    "name_he": "קורנפלקס",
+    "name_en": "Cornflakes",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "דגני תירס",
+      "קורנפלקס תירס"
+    ],
+    "svg": "cornflakes.svg",
+    "mono_svg": "mono/cornflakes.svg"
+  },
+  {
+    "id": "beef_patties",
+    "name_he": "קציצות בקר",
+    "name_en": "Beef patties in sauce",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "קציצת בקר",
+      "קציצות בקר ברוטב"
+    ],
+    "svg": "beef_patties.svg",
+    "mono_svg": "mono/beef_patties.svg"
+  },
+  {
+    "id": "baked_fish",
+    "name_he": "פילה דג אפוי",
+    "name_en": "Baked fish fillet",
+    "group": "Meals & pantry",
+    "aliases_he": [
+      "פילה דג בתנור",
+      "דג בתנור"
+    ],
+    "svg": "baked_fish.svg",
+    "mono_svg": "mono/baked_fish.svg"
+  },
+  {
+    "id": "yellow_cheese",
+    "name_he": "גבינה צהובה",
+    "name_en": "Yellow cheese",
+    "group": "Dairy & protein",
+    "aliases_he": [
+      "גבינה צהובה 9%",
+      "גבינה צהובה 28%",
+      "גבינה צהובה פרוסה"
+    ],
+    "svg": "yellow_cheese.svg",
+    "mono_svg": "mono/yellow_cheese.svg"
+  },
+  {
+    "id": "lahmacun",
+    "name_he": "לחמעג׳ון",
+    "name_en": "Lahmacun",
+    "group": "Israeli & Middle Eastern",
+    "aliases_he": [
+      "לחמעגון",
+      "לחמג׳ון"
+    ],
+    "svg": "lahmacun.svg",
+    "mono_svg": "mono/lahmacun.svg"
   }
 ]
